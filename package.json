@@ -1,0 +1,1 @@
+{"description":"One short SOL price call for tomorrow (5 Dec 2026) with market thesis and invalidation level, built for make.fun's SOL Tomorrow bounty. v2 flips v1's broken $68-$70 call to $60-$62 after SOL broke below $65.50 support.","license":"MIT","name":"sol-tomorrow-01-v2","private":true,"type":"module","version":"1.0.0"}
